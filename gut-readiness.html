@@ -212,6 +212,22 @@
       .gr-callout { padding:30px 26px; }
     }
   </style>
+  <script>
+  (function () {
+    if (!/^\/gut-readiness(?:\/|\.html)?$/.test(window.location.pathname)) {
+      return;
+    }
+
+    if (document.querySelector('script[src*="static.klaviyo.com/onsite/"]')) {
+      return;
+    }
+
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "https://static.klaviyo.com/onsite/js/UtXadm/klaviyo.js";
+    document.head.appendChild(script);
+  })();
+  </script>
 </head>
 <body class="gr">
 
